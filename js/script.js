@@ -31,4 +31,5 @@ boto.addEventListener("click", function() {
     indexAnterior = indexAleatori;
     
     textCuriositat.textContent = curiositats[indexAleatori];
+
 });
